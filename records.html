@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alpine Ascents - Records & Clubs</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap">
+            <div class="logo">
+                <h2>🏔️ ALPINE ASCENTS</h2>
+                <p>Explore The Mountains</p>
+            </div>
+            <div class="visitor text-end">
+                <p>Visitors: <span id="visitors">1</span></p>
+                <p>Date: <span id="date"></span></p>
+                <p>Time: <span id="time"></span></p>
+            </div>
+        </div>
+    </header>
+    <nav class="main-nav">
+        <div class="container">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="history.html#history">History</a>
+            <a href="history.html#types">Types</a>
+            <a href="techniques.html#techniques">Techniques</a>
+            <a href="techniques.html#safety">Safety</a>
+            <a href="records.html#records">Records</a>
+            <a href="records.html#clubs">Clubs</a>
+            <a href="gallery.html#gallery">Gallery</a>
+            <a href="gallery.html#news">Latest News</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </nav>
+    <section class="history-banner text-center">
+        <div class="container">
+            <h1>Mountain Records & Achievements</h1>
+            <p>Discover famous mountain peaks and mountaineering clubs.</p>
+        </div>
+    </section>
+    <main class="container py-5">
+        <section id="records" class="content-section">
+            <h2 class="section-title">Mountain Records & Achievements</h2>
+            <div class="row g-4 mt-3">
+                <div class="col-md-4">
+                    <div class="card history-card h-100">
+                        <img src="images/mountains/Mount Everest.png" class="card-img-top" alt="Mount Everest">
+                        <div class="card-body">
+                            <h3>Mount Everest</h3>
+                            <p>World's highest mountain.</p>
+                            <h5>8,848.86 Metres</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card history-card h-100">
+                        <img src="images/mountains/K2 mountain.png" class="card-img-top" alt="K2 mountain">
+                        <div class="card-body">
+                            <h3>K2</h3>
+                            <p>Second-highest mountain.</p>
+                            <h5>8,611 Metres</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card history-card h-100">
+                        <img src="images/mountains/nanga parbat.png" class="card-img-top" alt="Nanga Parbat">
+                        <div class="card-body">
+                            <h3>Nanga Parbat</h3>
+                            <p>Famous mountain of Pakistan.</p>
+                            <h5>8,126 Metres</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="clubs" class="content-section mt-5">
+            <h2 class="section-title">Mountaineering Clubs</h2>
+            <p class="section-intro">Explore mountaineering clubs and their locations.</p>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="card history-card h-100 p-3">
+                        <div class="card-body">
+                            <h3>Alpine Club of Pakistan</h3>
+                            <p>Islamabad, Pakistan</p>
+                            <img src="images/club/alpine club.png" class="card-img-top" alt="Alpine Club">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Alpine+Club+of+Pakistan"
+                                target="_blank" rel="noopener">View Location</a>
+                            <img src="images/alpine club.png" alt="Alpine Club of Pakistan">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card history-card h-100 p-3">
+                        <div class="card-body">
+                            <h3>The Alpine Club</h3>
+                            <p>London, UK</p>
+                            <img src="images/club/alpine uk.png" class="card-img-top" alt="Alpine Club UK">
+                            <a href="https://www.google.com/maps/search/?api=1&query=The+Alpine+Club+London"
+                                target="_blank" rel="noopener">View Location</a>
+                            <img src="images/alpine uk.png" alt="The Alpine Club UK">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card history-card h-100 p-3">
+                        <div class="card-body">
+                            <h3>American Alpine Club</h3>
+                            <p>Golden, Colorado, USA</p>
+                            <img src="images/club/alpine usa.png" class="card-img-top" alt="Alpine Club USA">
+                            <a href="https://www.google.com/maps/search/?api=1&query=American+Alpine+Club"
+                                target="_blank" rel="noopener">View Location</a>
+                            <img src="images/alpine usa.png" alt="American Alpine Club">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="location-box mt-4">
+                <button class="btn btn-success" id="findLocation">Find My Location</button>
+                <p id="location" class="mt-3">Your location will appear here.</p>
+            </div>
+            <iframe class="w-100 mt-3 map-frame" src="https://www.google.com/maps?q=Mount%20Everest&output=embed"
+                title="Mount Everest map" loading="lazy"></iframe>
+        </section>
+    </main>
+    <footer class="text-center">
+        <h2>ALPINE ASCENTS</h2>
+        <p>Explore Mountains | Discover Adventures</p>
+        <p>Email: info@alpineascents.com</p>
+        <p>© 2026 Alpine Ascents. All Rights Reserved.</p>
+    </footer>
+    <div class="ticker">
+        <span id="date"></span> | <span id="time"></span> | Alpine Ascents - Explore the Mountains!
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery & Latest News - Alpine Ascents</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap">
+            <div class="logo">
+                <h2>🏔️ ALPINE ASCENTS</h2>
+                <p>Explore The Mountains</p>
+            </div>
+            <div class="visitor text-end">
+                <p>Date: <span id="date"></span></p>
+                <p>Time: <span id="time"></span></p>
+                <p>Visitors: <span id="visitors">1</span></p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="history.html#history">History</a>
+            <a href="history.html#types">Types</a>
+            <a href="techniques.html#techniques">Techniques</a>
+            <a href="techniques.html#safety">Safety</a>
+            <a href="records.html#records">Records</a>
+            <a href="records.html#clubs">Clubs</a>
+            <a href="gallery.html#gallery">Gallery</a>
+            <a href="gallery.html#news">Latest News</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </nav>
+
+    <section class="gallery-banner text-center">
+        <div class="container">
+            <h1>Mountain Adventure Gallery</h1>
+            <p>Explore amazing mountain adventures, beautiful landscapes and exciting climbing experiences.</p>
+        </div>
+    </section>
+
+    <main class="container py-5">
+        <section id="gallery">
+            <h2 class="section-title">Explore Our Gallery</h2>
+            <p class="section-intro">Discover six exciting parts of mountaineering and outdoor adventures.</p>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card gallery-card h-100">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&q=85" class="card-img-top" alt="Mountain climbing">
+                        <div class="card-body">
+                            <h3>Mountain Climbing</h3>
+                            <p>Challenge yourself by climbing beautiful mountain peaks and rocky trails.</p>
+                            <button class="btn btn-success detail" data-title="Mountain Climbing" data-image="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=90" data-text="Mountain climbing is an exciting outdoor activity in which people climb hills and high mountain peaks. Climbers need proper training, suitable boots, helmets, warm clothing and the right equipment. Beginners should start with easy routes and learn from experienced guides. Always check the weather and remember that a safe return is more important than reaching the summit.">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card gallery-card h-100">
+                        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=900&q=85" class="card-img-top" alt="Trekking through mountains">
+                        <div class="card-body">
+                            <h3>Trekking Adventures</h3>
+                            <p>Walk through scenic trails, forests and valleys while enjoying nature.</p>
+                            <button class="btn btn-success detail" data-title="Trekking Adventures" data-image="https://images.unsplash.com/photo-1551632811-561732d1e306?w=1200&q=90" data-text="Trekking is a journey on foot through natural areas such as mountains, forests and valleys. It allows people to enjoy fresh air, exercise and beautiful views. Before a trek, plan your route, carry enough water and food, wear comfortable hiking boots and tell someone about your expected return time.">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card gallery-card h-100">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&q=85" class="card-img-top" alt="Snowy mountain base camp">
+                        <div class="card-body">
+                            <h3>Base Camp Life</h3>
+                            <p>Prepare for an expedition, organize supplies and rest before the climb.</p>
+                            <button class="btn btn-success detail" data-title="Base Camp Life" data-image="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=90" data-text="A base camp is an important resting and preparation place during a mountain expedition. Climbers use it to organize equipment, check supplies, eat meals, rest and plan the next stage of their journey. Keeping the camp clean and following the expedition leader's instructions helps the team stay safe and organized.">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card gallery-card h-100">
+                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&q=85" class="card-img-top" alt="Beautiful mountain landscape">
+                        <div class="card-body">
+                            <h3>Natural Beauty</h3>
+                            <p>Enjoy peaceful valleys, green forests, clear lakes and stunning views.</p>
+                            <button class="btn btn-success detail" data-title="Natural Beauty" data-image="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&q=90" data-text="Mountain regions are famous for their natural beauty, including high peaks, green forests, clear lakes and peaceful valleys. Visitors should respect the environment by staying on marked trails, avoiding damage to plants and taking their rubbish home. Protecting nature keeps these places beautiful for everyone.">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card gallery-card h-100">
+                        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900&q=85" class="card-img-top" alt="Snow-covered mountain at night">
+                        <div class="card-body">
+                            <h3>Snow Expeditions</h3>
+                            <p>Experience winter mountain journeys and explore snowy peaks safely.</p>
+                            <button class="btn btn-success detail" data-title="Snow Expeditions" data-image="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&q=90" data-text="Snow expeditions take climbers into cold and snowy mountain environments. They require warm layered clothing, suitable boots and specialist equipment. Weather and snow conditions can change quickly, so climbers should check forecasts and get advice from experienced local guides. Beginners should never enter dangerous snowy terrain without proper training and supervision.">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card gallery-card h-100">
+                        <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?w=900&q=85" class="card-img-top" alt="Mountain summit in sunlight">
+                        <div class="card-body">
+                            <h3>Summit Success</h3>
+                            <p>Celebrate reaching the top after preparation, teamwork and effort.</p>
+                            <button class="btn btn-success detail" data-title="Summit Success" data-image="https://images.unsplash.com/photo-1464278533981-50106e6176b1?w=1200&q=90" data-text="Reaching a summit can be a memorable achievement after hours or days of effort. Climbers should celebrate responsibly and remember that the journey is not complete until everyone returns safely. Plan enough time for the descent, monitor the weather and follow the group leader's decisions.">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="news" class="news-section mt-5">
+            <h2 class="section-title">Latest News & Mountain Updates</h2>
+            <p class="section-intro">Useful educational updates and reminders for climbers, hikers and adventure lovers.</p>
+            <div class="row g-3">
+                <div class="col-md-6"><article class="news-content"><h3>1. Check Weather Before Every Climb</h3><p>Mountain weather can change quickly. Before starting a climb, check a reliable weather forecast and ask local guides about trail conditions. If the weather becomes dangerous, change your plan or return to a safe place.</p><p class="news-note">Safety Tip: Carry warm clothes, rain protection and a way to contact your group.</p></article></div>
+                <div class="col-md-6"><article class="news-content"><h3>2. Inspect Your Climbing Equipment</h3><p>Check your backpack, boots, helmet and other gear before leaving. Look for damage and make sure everything fits correctly. Beginners should learn to use specialist equipment with a trained instructor.</p><p class="news-note">Preparation Tip: Make an equipment checklist before every trip.</p></article></div>
+                <div class="col-md-6"><article class="news-content"><h3>3. Keep Mountain Trails Clean</h3><p>Visitors can protect mountain areas by staying on marked trails, avoiding loud noise and taking all rubbish home. Do not disturb wildlife or damage plants.</p><p class="news-note">Nature Tip: Leave the mountain as clean as you found it.</p></article></div>
+                <div class="col-md-6"><article class="news-content"><h3>4. Teamwork Makes Expeditions Safer</h3><p>Team members can support each other, share useful information and make decisions together. Stay close to your group, listen to your guide and tell others if you feel tired or unwell.</p><p class="news-note">Team Tip: Never leave a team member behind without a safe plan.</p></article></div>
+                <div class="col-md-6"><article class="news-content"><h3>5. Beginners Should Start With Easy Trails</h3><p>People who are new to mountaineering should begin with short and easy routes. This helps them learn basic navigation and gain outdoor experience with suitable guidance.</p><p class="news-note">Beginner Tip: Build your skills step by step.</p></article></div>
+                <div class="col-md-6"><article class="news-content"><h3>6. Stay Hydrated During Mountain Adventures</h3><p>Carry enough drinking water and take regular breaks during your journey. Eat suitable snacks and pay attention to signs of tiredness.</p><p class="news-note">Health Tip: Drink water regularly, even when the weather is cool.</p></article></div>
+            </div>
+            <p class="news-disclaimer mt-3">Note: These are general educational mountain updates prepared for this student website project. They are not live breaking-news reports.</p>
+        </section>
+    </main>
+
+    <div class="custom-modal" id="detailModal">
+        <div class="modal-box">
+            <button class="close-modal" aria-label="Close">&times;</button>
+            <h2 id="modalTitle"></h2>
+            <img src="" id="modalImage" alt="Selected mountain activity">
+            <p id="modalText"></p>
+        </div>
+    </div>
+
+    <footer class="text-center">
+        <h2>ALPINE ASCENTS</h2>
+        <p>Explore The Mountains With Us</p>
+        <p>Learn, Prepare, Climb and Protect Nature.</p>
+        <p>© 2026 Alpine Ascents. All Rights Reserved.</p>
+    </footer>
+    <div class="ticker">Welcome To Alpine Ascents | Explore | Adventure | Climbing</div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
